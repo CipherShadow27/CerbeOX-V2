@@ -17,7 +17,7 @@ import time
 from  widgets.crimson_optic import CerberusDaemon  # Importas tu componente
 
 
-class blood_stream(ctk.CTk):
+class k3rbeye(ctk.CTk):
     """recursos compartidos. themes.py define los colores oficiales y audio_fx.py sintetiza y dispara los sonidos en segundo plano sin bloquear la ventana."""
 
     def __init__(self):
@@ -124,5 +124,5 @@ class blood_stream(ctk.CTk):
 
 if __name__ == "__main__":
     ctk.set_appearance_mode("dark")
-    app = blood_stream()
+    app = k3rbeye()
     app.mainloop()

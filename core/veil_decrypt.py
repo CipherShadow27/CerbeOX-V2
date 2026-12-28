@@ -12,8 +12,7 @@ ayuda,  cerberus solo susura glitch y Cypher es el unico que
   puede interpretar cuando los demas solo escuchan estatica.
 ============================================================
 """
-
-# core/daemon_sfx.py
+# core/GlitchVeiLoop.py
 import io
 import math
 import random
